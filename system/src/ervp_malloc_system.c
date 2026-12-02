@@ -2,12 +2,12 @@
 #include "ervp_variable_allocation.h"
 #include "ervp_per_core.h"
 
-volatile uintptr_t heap_sram_addr NOTCACHED_DATA = 0;
-volatile uintptr_t heap_sram_lastaddr NOTCACHED_DATA = 0;
-volatile uintptr_t heap_dram_addr NOTCACHED_DATA = 0;
-volatile uintptr_t heap_dram_lastaddr NOTCACHED_DATA = 0;
-volatile uintptr_t heap_sram_last_id NOTCACHED_DATA = -1;
-volatile uintptr_t heap_dram_last_id NOTCACHED_DATA = -1;
+NOTCACHED_DATA volatile uintptr_t heap_sram_addr = 0;
+NOTCACHED_DATA volatile uintptr_t heap_sram_lastaddr = 0;
+NOTCACHED_DATA volatile uintptr_t heap_dram_addr = 0;
+NOTCACHED_DATA volatile uintptr_t heap_dram_lastaddr = 0;
+NOTCACHED_DATA volatile uintptr_t heap_sram_last_id = -1;
+NOTCACHED_DATA volatile uintptr_t heap_dram_last_id = -1;
 
 void *palloc_largeram_backpart(size_t size, size_t align_size)
 {
@@ -36,7 +36,7 @@ void *palloc_largeram_backpart(size_t size, size_t align_size)
   return (void *)ptr;
 }
 
-static ervp_private_cacheline_t private_cacheline PER_CORE_DATA;
+PER_CORE_DATA static ervp_private_cacheline_t private_cacheline;
 
 #if defined(CACHE_LINE_SIZE)
 static const int ALIGN_SIZE = CACHE_LINE_SIZE;

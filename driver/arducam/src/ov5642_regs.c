@@ -1,7 +1,7 @@
 #include "ov5642_regs.h"
 #include "ervp_variable_allocation.h"
 
-const sensor_reg OV5642_RAW[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_RAW[] =
 {
 	{0x3103,0x03},
 	{0x3008,0x82},
@@ -129,7 +129,7 @@ const sensor_reg OV5642_RAW[] ONCE_DATA =
 	{0xffff,0xff},	
 };
 
-const sensor_reg OV5642_1280x960_RAW[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_1280x960_RAW[] =
 {
 	{0x3103,0x93},
 	{0x3008,0x02},
@@ -406,7 +406,7 @@ const sensor_reg OV5642_1280x960_RAW[] ONCE_DATA =
 	{0xffff,0xff},	
 };
 
-const sensor_reg OV5642_1920x1080_RAW[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_1920x1080_RAW[] =
 {
 
 	{0x3808,0x07},
@@ -416,7 +416,7 @@ const sensor_reg OV5642_1920x1080_RAW[] ONCE_DATA =
 	{0xffff,0xff},	
 };
 
-const sensor_reg OV5642_640x480_RAW[] ONCE_DATA = 
+ONCE_DATA const sensor_reg OV5642_640x480_RAW[] = 
 {
 	{0x3808,0x02},
 	{0x3809,0x80},
@@ -425,7 +425,7 @@ const sensor_reg OV5642_640x480_RAW[] ONCE_DATA =
 	{0xffff,0xff},	
 };
 
-const sensor_reg OV5642_RGB_565[] ONCE_DATA = 
+ONCE_DATA const sensor_reg OV5642_RGB_565[] = 
 {
 	//{0x3808 ,0x01},
 	//{0x3809 ,0x40},
@@ -439,7 +439,7 @@ const sensor_reg OV5642_RGB_565[] ONCE_DATA =
 	{0xffff, 0xff},	
 };
 
-const sensor_reg OV5642_QVGA_YUV[] ONCE_DATA = 
+ONCE_DATA const sensor_reg OV5642_QVGA_YUV[] = 
 {
 	{0x3103 ,0x93},
 	{0x3008 ,0x82},
@@ -1036,7 +1036,7 @@ const sensor_reg OV5642_QVGA_YUV[] ONCE_DATA =
 	{0xffff, 0xff}
 };
 
-const sensor_reg OV5642_VGA_YUV[] ONCE_DATA = 
+ONCE_DATA const sensor_reg OV5642_VGA_YUV[] = 
 	//13.1.1 VGA Preview
 	// for the setting , 24M Mlck input and 24M Plck output
 	//15fps YUV mode
@@ -1631,7 +1631,7 @@ const sensor_reg OV5642_VGA_YUV[] ONCE_DATA =
 	{0xffff ,0xff}
 };
 
-const sensor_reg OV5642_QSXGA_JPEG[] ONCE_DATA = 
+ONCE_DATA const sensor_reg OV5642_QSXGA_JPEG[] = 
 {
 // QSXGA JPEG Capture, 7.5fps, 24 Mhz input clock,24Mhz PCLK
 	{0x3011 ,0x08},
@@ -1650,7 +1650,7 @@ const sensor_reg OV5642_QSXGA_JPEG[] ONCE_DATA =
 	{0xffff,0xff},	
 };
 
-const sensor_reg OV5642_320x240[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_320x240[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0xa8},
@@ -1681,7 +1681,7 @@ const sensor_reg OV5642_320x240[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_640x480[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_640x480[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0xa8},
@@ -1712,7 +1712,7 @@ const sensor_reg OV5642_640x480[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_1280x960[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_1280x960[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0xB0},
@@ -1742,7 +1742,7 @@ const sensor_reg OV5642_1280x960[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_1600x1200[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_1600x1200[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0xB0},
@@ -1772,7 +1772,7 @@ const sensor_reg OV5642_1600x1200[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_1024x768[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_1024x768[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0xB0},
@@ -1805,7 +1805,7 @@ const sensor_reg OV5642_1024x768[] ONCE_DATA =
 
 
 
-const sensor_reg OV5642_2048x1536[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_2048x1536[] =
 {
 	{0x3800 ,0x01},
 	{0x3801 ,0xb0},
@@ -1869,7 +1869,7 @@ const sensor_reg OV5642_2048x1536[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_2592x1944[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_2592x1944[] =
 {
     
 	{0x3800 ,0x1 },
@@ -1900,7 +1900,7 @@ const sensor_reg OV5642_2592x1944[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_QVGA_Preview[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_QVGA_Preview[] =
 {
 	{0x3017, 0x7f},
 	{0x3018, 0xfc},
@@ -6535,7 +6535,7 @@ const sensor_reg OV5642_QVGA_Preview[] ONCE_DATA =
 	{0xffff,0xff},
 };        
 
-const sensor_reg OV5642_JPEG_Capture_QSXGA[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_JPEG_Capture_QSXGA[] =
 {
 	//OV5642_ QSXGA _YUV7.5 fps
 	// 24 MHz input clock, 24Mhz pclk
@@ -6611,7 +6611,7 @@ const sensor_reg OV5642_JPEG_Capture_QSXGA[] ONCE_DATA =
 };
 
 
-const sensor_reg OV5642_SVGA[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_SVGA[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0x50},
@@ -6643,7 +6643,7 @@ const sensor_reg OV5642_SVGA[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_QSXGA[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_QSXGA[] =
 {
 	{0x3503 ,0x07},
 	{0x3000 ,0x00},
@@ -6712,7 +6712,7 @@ const sensor_reg OV5642_QSXGA[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_SXGA[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_SXGA[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0x8A},
@@ -6742,7 +6742,7 @@ const sensor_reg OV5642_SXGA[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_QXGA[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_QXGA[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0x8A},
@@ -6772,7 +6772,7 @@ const sensor_reg OV5642_QXGA[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_UXGA[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_UXGA[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0x8A},
@@ -6802,7 +6802,7 @@ const sensor_reg OV5642_UXGA[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_CIF[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_CIF[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0x50},
@@ -6832,7 +6832,7 @@ const sensor_reg OV5642_CIF[] ONCE_DATA =
 	{0xffff, 0xff},
 };
 
-const sensor_reg OV5642_QCIF[] ONCE_DATA =
+ONCE_DATA const sensor_reg OV5642_QCIF[] =
 {
 	{0x3800 ,0x1 },
 	{0x3801 ,0x50},

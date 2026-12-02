@@ -54,7 +54,7 @@ static const int TCB_STATUS_REQUESTED = 1;
 static const int TCB_STATUS_RUNNING = 2;
 static const int TCB_STATUS_FINISH = 3;
 
-static volatile ervp_thread_control_block_t tcb_buffer[NUM_CORE_WORKER] NOTCACHED_DATA;
+NOTCACHED_DATA static volatile ervp_thread_control_block_t tcb_buffer[NUM_CORE_WORKER];
 
 static inline void _tcb_init(ervp_thread_control_block_t *tbc)
 {

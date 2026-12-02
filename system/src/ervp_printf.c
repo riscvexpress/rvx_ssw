@@ -123,7 +123,7 @@
 #include <float.h>
 #endif
 
-int ready_to_print NOTCACHED_DATA = 0;
+NOTCACHED_DATA int ready_to_print = 0;
 
 static int uart_index_for_printf __attribute__ ((section(".private"))) = UART_INDEX_FOR_UART_PRINTF;
 

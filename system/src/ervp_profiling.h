@@ -51,7 +51,7 @@ static inline void profiling_print() {};
   } while (0)
 
 #define PROFILING_START()                                   \
-  static profile_t *section PER_CORE_DATA = NULL;           \
+  PER_CORE_DATA static profile_t *section = NULL;           \
   {                                                         \
     if (PER_CORE(section) == NULL)                          \
       PER_CORE(section) = profiling_register(__func__);     \

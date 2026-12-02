@@ -15,7 +15,7 @@
 #include "ervp_per_core.h"
 
 #ifdef USE_REUSE_MEMORY_ALLOCATOR
-static memory_allocator_t default_allocator PER_CORE_DATA;
+PER_CORE_DATA static memory_allocator_t default_allocator;
 #endif
 
 __attribute__((weak)) void *malloc_rvx(size_t size)

@@ -914,5 +914,5 @@ __attribute__((weak)) void npx_forward_shortcut_layer_default(void *layer_ptr, e
 __attribute__((weak)) void npx_forward_layer_block_default(void *layer_ptr, ervp_mop_mapping_t *mop_mapping, npx_layerio_state_t *state)
 {
   npx_layer_block_t *layer = (npx_layer_block_t *)layer_ptr;
-  state->output_tsseq = _npx_foward_layer_sequence(layer->layer_compute_seq, state->input_tsseq, 0, layer->num_layer, 0);
+  state->output_tsseq = _npx_forward_layer_sequence(layer->layer_compute_seq, state->input_tsseq, 0, layer->num_layer, 0);
 }

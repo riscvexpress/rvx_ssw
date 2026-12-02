@@ -21,7 +21,7 @@ struct npx_spm_block
 
 static uintptr_t BUFFER_START_ADDR = 0;
 static size_t BUFFER_MAX_SIZE = 0;
-static npx_spm_block_t *npx_spm_allocator NOTCACHED_DATA = NULL;
+NOTCACHED_DATA static npx_spm_block_t *npx_spm_allocator = NULL;
 
 __attribute__((weak)) void npx_spm_create(uintptr_t baseaddr, size_t size)
 {
@@ -67,7 +67,7 @@ __attribute__((weak)) void npx_spm_destroy()
 	npx_spm_allocator = NULL;
 }
 
-static int lack_amount NOTCACHED_DATA = 0;
+NOTCACHED_DATA static int lack_amount = 0;
 
 __attribute__((weak)) void npx_spm_report()
 {

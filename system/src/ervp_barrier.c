@@ -84,8 +84,8 @@ static inline void wait_barrier(int barrier_index, unsigned int private_tag)
 
 #ifdef USE_SW_BARRIER
 
-volatile static int global_tag[NUM_BARRIER] NOTCACHED_DATA = {0};
-volatile static int num_reached[NUM_BARRIER] NOTCACHED_DATA = {0};
+NOTCACHED_DATA static volatile int global_tag[NUM_BARRIER] = {0};
+NOTCACHED_DATA static volatile int num_reached[NUM_BARRIER] = {0};
 
 static inline unsigned int get_global_tag(int barrier_index)
 {

@@ -9,7 +9,7 @@
 
 static const int DEFAULT_CHUNK_SIZE = 1024;
 
-static FAKEFILE* dict NOTCACHED_DATA = NULL;
+NOTCACHED_DATA static FAKEFILE* dict = NULL;
 
 void fakefile_print(FAKEFILE* fp, int num_char);
 

@@ -46,7 +46,7 @@ static void handle_external_interrupt();
 /* body */
 //////////
 
-static function_ptr_t software_isr PER_CORE_DATA;
+PER_CORE_DATA static function_ptr_t software_isr;
 
 static inline unsigned int sw_itr_cmd(unsigned int cmd)
 {

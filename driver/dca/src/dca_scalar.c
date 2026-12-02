@@ -4,9 +4,9 @@
 
 #define NUM_SCALAR_MATRIX 16
 
-static UNKNOWN_TYPE scalar_matrix_value[NUM_SCALAR_MATRIX] NOTCACHED_DATA;
-static ErvpMatrixInfo scalar_matrix_info[NUM_SCALAR_MATRIX] NOTCACHED_DATA;
-static int scalar_matrix_index NOTCACHED_DATA;
+NOTCACHED_DATA static UNKNOWN_TYPE scalar_matrix_value[NUM_SCALAR_MATRIX];
+NOTCACHED_DATA static ErvpMatrixInfo scalar_matrix_info[NUM_SCALAR_MATRIX];
+NOTCACHED_DATA static int scalar_matrix_index;
 
 static void __attribute__((constructor)) construct_dca_scalar()
 {

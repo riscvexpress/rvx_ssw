@@ -24,11 +24,11 @@ static inline uint64_t get_profiling_tick() { return get_real_clock_tick(); }
 static const int RECORDING_IDLE = 0;
 static const int RECORDING_BUSY = 1;
 
-static profile_t *section_table PER_CORE_DATA = NULL;
-static int profile_id PER_CORE_DATA = 0;
+PER_CORE_DATA static profile_t *section_table = NULL;
+PER_CORE_DATA static int profile_id = 0;
 
 static const int MIN_ACCURATE_TICK = 10;
-static float min_duration_ms PER_CORE_DATA = 0;
+PER_CORE_DATA static float min_duration_ms = 0;
 
 static inline int __enter_profiling()
 {

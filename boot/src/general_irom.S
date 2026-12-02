@@ -2,6 +2,16 @@
 #include "ervp_external_peri_group_memorymap.h"
 #include "platform_info.h"
 
+#ifdef INCLUDE_QSPI_FLASH
+#define FLASH_READ_INST 0x6C
+#define FLASH_HEADER_CMD 0x2205
+#define FLASH_RX_CMD 0x1800
+#else
+#define FLASH_READ_INST 0x13
+#define FLASH_HEADER_CMD 0x2204
+#define FLASH_RX_CMD 0x1000
+#endif
+
 boot_start:
   set_static_register:
     // x0: zero
@@ -130,7 +140,7 @@ read_one_byte_from_flash: // a0: flash addr to read, a1: value
   cmd:
     srli t0, a0, 24
     slli t0, t0, 8
-    ori t0, t0, 0x13
+    ori t0, t0, FLASH_READ_INST
     srli t1, a0, 16
     andi t1, t1, 0xFF
     slli t1, t1, 16
@@ -141,11 +151,11 @@ read_one_byte_from_flash: // a0: flash addr to read, a1: value
     sw t0, 0x44(s2)
     andi t0, a0, 0xFF
     sw t0, 0x44(s2)
-    li t2, 0x2204
+    li t2, FLASH_HEADER_CMD
     sw t2, 0x3C(s2)
     jal wait_ready
   read_rx_fifo:
-    li t2, 0x1000
+    li t2, FLASH_RX_CMD
     sw t2, 0x3C(s2)
     li t1, 0x1000000
 1:  lw t0, 0x14(s2)

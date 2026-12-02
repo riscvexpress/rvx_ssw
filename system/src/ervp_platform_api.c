@@ -54,7 +54,7 @@ extern linker_var_t _dram_end_;
 extern linker_var_t _heap_dram_baseaddr_;
 #endif
 
-int num_restart NON_VOLATILE = 0;
+NON_VOLATILE int num_restart = 0;
 
 void print_linker_var()
 {

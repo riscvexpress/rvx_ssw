@@ -11,16 +11,16 @@
 #include "npx_spm.h"
 #endif
 
-char trackedvar_track_enable PER_CORE_DATA;
+PER_CORE_DATA char trackedvar_track_enable;
 
 #ifdef USE_SMART_FLUSH
 
-static utset trackedvar_track PER_CORE_DATA;
-static memory_allocator_t smart_allocator PER_CORE_DATA;
+PER_CORE_DATA static utset trackedvar_track;
+PER_CORE_DATA static memory_allocator_t smart_allocator;
 
-static unsigned short free_list_max_size PER_CORE_DATA;
-static unsigned short free_list_current_size PER_CORE_DATA;
-static void **delayed_free_list PER_CORE_DATA;
+PER_CORE_DATA static unsigned short free_list_max_size;
+PER_CORE_DATA static unsigned short free_list_current_size;
+PER_CORE_DATA static void **delayed_free_list;
 
 static inline void increase_delayed_free_list()
 {

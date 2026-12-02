@@ -180,7 +180,7 @@ void _npx_layer_output_release(npx_layer_compute_t *layer_compute)
 
 __attribute__((weak))
 npx_layerio_tsseq_t *
-_npx_foward_layer_sequence(npx_layer_compute_t **layer_compute_seq, const npx_layerio_tsseq_t *input_tsseq, int layer_start_index, int layer_end_index, int top)
+_npx_forward_layer_sequence(npx_layer_compute_t **layer_compute_seq, const npx_layerio_tsseq_t *input_tsseq, int layer_start_index, int layer_end_index, int top)
 {
   profile_t *section;
   npx_layerio_state_t state;
@@ -244,7 +244,7 @@ npx_inference(npx_network_t *net, const npx_layerio_tsseq_t *input_tsseq, int la
     printf_subsubsection(SKIP_SIM, "Layer %d ~ %d", layer_start_index, layer_end_index - 1);
   }
   trackedvar_track_start();
-  result = _npx_foward_layer_sequence(net->layer_compute_seq, input_tsseq, layer_start_index, layer_end_index, 1);
+  result = _npx_forward_layer_sequence(net->layer_compute_seq, input_tsseq, layer_start_index, layer_end_index, 1);
   trackedvar_track_end();
   net->layer_compute_seq[layer_end_index - 1]->output_usage_count++; // external usage
   NPX_PROFILING_END();
